@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Маникюрный салон</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0; padding: 0;
+            background-color: #fff0f5;
+            color: #333;
+        }
+        header {
+            background-color: #d46a6a;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            margin: 10px 0;
+            text-align: center;
+        }
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #d46a6a;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        main {
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 0 20px;
+        }
+        h1, h2 {
+            color: #d46a6a;
+        }
+        .services {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 20px;
+        }
+        .service {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 0 6px rgba(212,106,106,0.5);
+            padding: 15px;
+            width: 25%;
+            box-sizing: border-box;
+            text-align: center;
+        }
+        .service img {
+            width: 100%;
+            border-radius: 8px;
+            margin-bottom: 10px;
+        }
+        footer {
+            background-color: #d46a6a;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Добро пожаловать в маникюрный салон "Красота"!</h1>
+        <p>Подарите своим рукам заботу и красоту</p>
+    </header>
+
+    <nav>
+        <a href="#services">Услуги</a>
+        <a href="#about">О нас</a>
+        <a href="#contacts">Контакты</a>
+    </nav>
+
+    <main>
+        <section id="services">
+            <h2>Наши услуги</h2>
+            <div class="services">
+                <div class="service">
+                    <h3>Классический маникюр</h3>
+                    <img src="https://images.pexels.com/photos/4608548/pexels-photo-4608548.jpeg" alt="Классический маникюр" />
+                    <p>Обрезной и аппаратный маникюр с использованием качественной косметики.</p>
+                </div>
+                <div class="service">
+                    <h3>Гелевое покрытие</h3>
+                    <img src="https://images.pexels.com/photos/7881095/pexels-photo-7881095.jpeg" alt="Гелевое покрытие" />
+                    <p>Длительное покрытие гелем разных цветов и дизайнов.</p>
+                </div>
+                <div class="service">
+                    <h3>Наращивание ногтей</h3>
+                    <img src="https://images.pexels.com/photos/2533605/pexels-photo-2533605.jpeg" alt="Наращивание ногтей" />
+                    <p>Идеальная форма и длина с натуральным покрытием или дизайном.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="about">
+            <h2>О нас</h2>
+            <p>Наш салон работает уже более 5 лет и предлагает только лучшие услуги по уходу за ногтями. Мы используем только проверенные материалы и современные технологии для вашего комфорта и красоты. Есть гарантии и очень много хороших отзывов.</p>
+        </section>
+
+        <section id="contacts">
+            <h2>Контакты</h2>
+            <p>Мастер Марина: +7 953 680-72-48</p>
+            <p>Мастер Арина: +7 919 504-91-11</p>
+            <p>Адрес: Кировская область, район дома Обуви</p>
+           
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Маникюрный салон "Красота". Все права защищены.</p>
+    </footer>
+</body>
+</html>
